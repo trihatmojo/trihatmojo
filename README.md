@@ -2,6 +2,8 @@
 
 Builder focused on **AI Agentic Workflows**, **LLM Integrations**, and **Practical Web Automation**. I enjoy building resilient, always-on tools and interactive web apps that solve real problems.
 
+🔗 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/bagas-trihat-910505407/)
+
 ## Featured Projects
 
 - **[WA-Gemini Autonomous AI Agent](https://github.com/trihatmojo/wa-gemini-bot-pribadi)** — 24/7 autonomous WhatsApp AI Agent built with Node.js, Baileys, and Google Gemini API featuring 7 function-calling tools, 4 specialist modes, native multimodal input (images, PDFs, voice notes), automatic model fallback with timeout guards, proactive daily briefings, and a [Live Web Mission Control Dashboard](https://wa-gemini-bot-pribadi.onrender.com).
