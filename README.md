@@ -1,12 +1,19 @@
 # Hi, I'm Trihatmojo 👋
 
-**AI Automation & Node.js Builder** based in Tangerang, Indonesia.  
-I focus on building practical AI-powered automation tools, messaging bots, and lightweight cloud workflows.
+Builder focused on **AI Agentic Workflows**, **LLM Integrations**, and **Practical Web Automation**. I enjoy building resilient, always-on tools that solve everyday problems.
 
-### Core Focus & Tech Stack
-- **Languages & Runtime:** JavaScript (Node.js), Python, Shell/CLI
-- **AI & Automation:** Google Gemini API (`@google/genai`), Prompt & Persona Engineering, AI Agent Workflows
-- **Backend & Cloud:** Express.js, WebSockets (Baileys), Git/GitHub, Render, Uptime Monitoring
+## Featured Project
 
-### Featured Project
-- **[wa-gemini-bot-pribadi](https://github.com/trihatmojo/wa-gemini-bot-pribadi)** — 24/7 personal WhatsApp AI assistant built with Node.js, Baileys (8-digit pairing code), Express keep-alive server, and Google Gemini API, deployed on Render.
+- **[WA-Gemini Autonomous AI Agent](https://github.com/trihatmojo/wa-gemini-bot-pribadi)** — 24/7 autonomous WhatsApp AI Agent built with Node.js, Baileys, and Google Gemini API featuring 7 function-calling tools, 4 specialist modes, native multimodal input (images, PDFs, voice notes), automatic model fallback with timeout guards, proactive daily briefings, and a [Live Web Mission Control Dashboard](https://wa-gemini-bot-pribadi.onrender.com).
+
+## Tech Stack
+
+- **Languages & Runtime:** JavaScript (ES Modules), Node.js, HTML/CSS
+- **AI & Agents:** Google Gemini API (`@google/genai`), Function Calling (ReAct), Multimodal Processing, Prompt Engineering
+- **Backend & Deployment:** Express.js, REST APIs, Render Cloud, Git & GitHub
+
+## Currently Exploring
+
+- Multi-step AI Agents & tool orchestration
+- Real-time web dashboards & workflow automation
+- Clean production engineering (error resilience, observability, documentation)
