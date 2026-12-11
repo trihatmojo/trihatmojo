@@ -2,7 +2,7 @@
 
 Builder focused on **AI Agentic Workflows**, **LLM Integrations**, and **Practical Web Automation**. I enjoy building resilient, always-on tools and interactive web apps that solve real problems.
 
-🔗 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/bagas-trihat-910505407/)
+🔗 **Connect with me:** [Portfolio](https://trihatmojo.github.io) · [LinkedIn](https://www.linkedin.com/in/bagas-trihat-910505407/)
 
 ## Featured Projects
 
