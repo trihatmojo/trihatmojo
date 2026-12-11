@@ -12,6 +12,14 @@ Builder focused on **AI Agentic Workflows**, **LLM Integrations**, and **Practic
 ## Open-Source Libraries (MIT · GitHub Actions CI)
 - **`brat-sticker-js`** — Zero-FFmpeg Node.js library for anti-clip Brat stickers and word-by-word animated WebP stickers using Sharp (`node:test` + GitHub Actions CI).
 - **`ats-score-js`** — Zero-dependency Node.js library for 4-dimension ATS resume scoring and job description keyword gap analysis (`node:test` + GitHub Actions CI).
+
+## Merged Open-Source Contributions
+
+- **8f4e/8f4e (PR #1725 — Merged)** — Refactored the TypeScript WebAssembly compiler preparser to reuse the shared `startsWithInstruction` directive matcher.
+- **aiacta-org/aiacta (PR #221 — Merged)** — Fixed minute-precision UTC ISO 8601 timestamp formatting across Node.js SDK, test harness, and Go SDK.
+- **sTUNTOW/openhalal (PR #13 — Merged)** — Added 14 canonical halal certifier tags verified against the Open Food Facts taxonomy (~220k+ real products).
+- **hannahro15/Musical-Match-Saga (PR #467 — Merged)** — Fixed Jest mock cleanup (`mockReset`) in the home-screen flow test suite to prevent cross-test leaks.
+
 ## Tech Stack
 
 - **Languages & Runtime:** JavaScript (ES Modules), Node.js, HTML5/CSS3
