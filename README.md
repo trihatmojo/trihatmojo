@@ -6,7 +6,7 @@ Builder focused on **AI Agentic Workflows**, **LLM Integrations**, and **Practic
 
 ## Featured Projects
 
-- **[WA-Gemini Autonomous AI Agent](https://github.com/trihatmojo/wa-gemini-bot-pribadi)** — 24/7 autonomous WhatsApp AI Agent built with Node.js, Baileys, and Google Gemini API featuring 7 function-calling tools, 4 specialist modes, native multimodal input (images, PDFs, voice notes), automatic model fallback with timeout guards, proactive daily briefings, and a [Live Web Mission Control Dashboard](https://wa-gemini-bot-pribadi.onrender.com).
+- **[WA-Gemini Autonomous AI Agent](https://github.com/trihatmojo/wa-gemini-bot-pribadi)** —24/7 autonomous WhatsApp Multi-Agent Swarm (v5.3) built with Node.js (ESM), Baileys, Google Gemini API (5-Agent Swarm + XHIGH thinking + multi-key auto-rotation), 15 function-calling tools, File Studio, and a zero-FFmpeg Sharp native animated WebP sticker engine with dynamic typography auto-fit.
 - **[ATS CV & Keyword Gap Analyzer](https://github.com/trihatmojo/ai-cv-analyzer)** — 100% client-side resume & ATS readiness analyzer with 4-dimension scoring, JD keyword gap detection, quantified impact auditing, and one-click `.md` report export (hosted on GitHub Pages).
 - **[Crypto & Market Analytics Dashboard](https://github.com/trihatmojo/crypto-market-dashboard)** — Real-time market analytics dashboard powered by the CoinGecko API with interactive 7-day SVG sparkline charts, USD/IDR switcher, persistent watchlist, and rate-limit snapshot fallback (hosted on GitHub Pages).
 
@@ -14,7 +14,7 @@ Builder focused on **AI Agentic Workflows**, **LLM Integrations**, and **Practic
 
 - **Languages & Runtime:** JavaScript (ES Modules), Node.js, HTML5/CSS3
 - **AI & Agents:** Google Gemini API (`@google/genai`), Function Calling (ReAct), Multimodal Processing, Prompt Engineering
-- **Backend & Frontend:** Express.js, REST APIs, SVG Data Visualization, Render Cloud, GitHub Pages
+- **Backend & Frontend:** Express.js, REST APIs, SVG Data Visualization, Sharp (Native Animated WebP & SVG), Render Cloud, GitHub Pages
 
 ## Currently Exploring
 
