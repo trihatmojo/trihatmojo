@@ -15,9 +15,9 @@ Builder focused on **AI Agentic Workflows**, **LLM Integrations**, and **Practic
 - **`brat-sticker-js`** — Zero-FFmpeg Node.js library for anti-clip Brat stickers and word-by-word animated WebP stickers using Sharp (`node:test` + GitHub Actions CI).
 - **`ats-score-js`** — Zero-dependency Node.js library for 4-dimension ATS resume scoring and job description keyword gap analysis (`node:test` + GitHub Actions CI).
 
-## Merged Open-Source Contributions (9 PRs)
+## Merged Open-Source Contributions (10 PRs)
 
-- **anoopcodehack/DevBoard (PR #712, #713, #714, #715 — Merged)** — Shipped 4 UI/UX & analytics features: completion rate percentage on overview card, snippet line counter in TaskCard header, Copy link action in TaskCard context menu, and empty-state hint on Activity Velocity heatmap.
+- **anoopcodehack/DevBoard (PR #712–#715, #727 — Merged)** — Shipped 5 UI/UX & analytics features: completion rate percentage on overview card, snippet line counter in TaskCard header, Copy link action in TaskCard context menu, empty-state hint on Activity Velocity heatmap, and Caps Lock warning on Login password input.
 - **8f4e/8f4e (PR #1729 — Merged)** — Refactored tokenizer and editor-state modules to share a single comment continuation line helper.
 - **8f4e/8f4e (PR #1725 — Merged)** — Refactored the TypeScript WebAssembly compiler preparser to reuse the shared `startsWithInstruction` directive matcher.
 - **aiacta-org/aiacta (PR #221 — Merged)** — Fixed minute-precision UTC ISO 8601 timestamp formatting across Node.js SDK, test harness, and Go SDK.
