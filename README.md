@@ -15,14 +15,18 @@ Builder focused on **AI Agentic Workflows**, **LLM Integrations**, and **Practic
 - **`brat-sticker-js`** — Zero-FFmpeg Node.js library for anti-clip Brat stickers and word-by-word animated WebP stickers using Sharp (`node:test` + GitHub Actions CI).
 - **`ats-score-js`** — Zero-dependency Node.js library for 4-dimension ATS resume scoring and job description keyword gap analysis (`node:test` + GitHub Actions CI).
 
-## Merged Open-Source Contributions (10 PRs)
+## Merged Open-Source Contributions (11 PRs)
 
-- **anoopcodehack/DevBoard (PR #712–#715, #727 — Merged)** — Shipped 5 UI/UX & analytics features: completion rate percentage on overview card, snippet line counter in TaskCard header, Copy link action in TaskCard context menu, empty-state hint on Activity Velocity heatmap, and Caps Lock warning on Login password input.
+- **anoopcodehack/DevBoard (PR #712–#715, #727, #731 — Merged)** — Shipped 6 UI/UX & analytics features: completion rate percentage on overview card, snippet line counter in TaskCard header, Copy link action in TaskCard context menu, empty-state hint on Activity Velocity heatmap, Caps Lock warning on Login password input, and auto-fill GitHub Issue # when pasting an Issue URL.
 - **8f4e/8f4e (PR #1729 — Merged)** — Refactored tokenizer and editor-state modules to share a single comment continuation line helper.
 - **8f4e/8f4e (PR #1725 — Merged)** — Refactored the TypeScript WebAssembly compiler preparser to reuse the shared `startsWithInstruction` directive matcher.
 - **aiacta-org/aiacta (PR #221 — Merged)** — Fixed minute-precision UTC ISO 8601 timestamp formatting across Node.js SDK, test harness, and Go SDK.
 - **sTUNTOW/openhalal (PR #13 — Merged)** — Added 14 canonical halal certifier tags verified against the Open Food Facts taxonomy (~220k+ real products).
 - **hannahro15/Musical-Match-Saga (PR #467 — Merged)** — Fixed Jest mock cleanup (`mockReset`) in the home-screen flow test suite to prevent cross-test leaks.
+
+## Certifications
+
+- **[Legacy JavaScript Algorithms and Data Structures V7 — freeCodeCamp](https://www.freecodecamp.org/certification/fcc-2acdcf35-fdc1-4055-950f-cd6ee15eea6f/javascript-algorithms-and-data-structures)** — Developer Certification (~300 hours of work, issued December 12, 2026).
 
 ## Tech Stack
 
