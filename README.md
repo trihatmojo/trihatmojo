@@ -6,7 +6,7 @@ Builder focused on **AI Agentic Workflows**, **LLM Integrations**, and **Practic
 
 ## Featured Projects
 
-- **[WA-Gemini Autonomous AI Agent](https://github.com/trihatmojo/wa-gemini-bot-pribadi)** — 24/7 autonomous WhatsApp Multi-Agent Swarm (v5.3) built with Node.js (ESM), Baileys, Google Gemini API (5-Agent Swarm + XHIGH thinking + multi-key auto-rotation), 15 function-calling tools, File Studio, and a zero-FFmpeg Sharp native animated WebP sticker engine with dynamic typography auto-fit.
+- **[WA-Gemini Autonomous AI Agent](https://github.com/trihatmojo/wa-gemini-bot-pribadi)** — 24/7 autonomous WhatsApp Multi-Agent Swarm (v5.3.1) built with Node.js (ESM), Baileys, Google Gemini API (5-Agent Swarm + XHIGH thinking + multi-key auto-rotation), 17 function-calling tools (including archived chat history & media inspection), persistent Cloudflare KV storage, File Studio, and a zero-FFmpeg Sharp native animated WebP sticker engine.
 - **[ATS CV & Keyword Gap Analyzer](https://github.com/trihatmojo/ai-cv-analyzer)** — 100% client-side resume & ATS readiness analyzer with 4-dimension scoring, JD keyword gap detection, quantified impact auditing, and one-click `.md` report export (hosted on GitHub Pages).
 - **[Crypto & Market Analytics Dashboard](https://github.com/trihatmojo/crypto-market-dashboard)** — Real-time market analytics dashboard powered by the CoinGecko API with interactive 7-day SVG sparkline charts, USD/IDR switcher, persistent watchlist, and rate-limit snapshot fallback (hosted on GitHub Pages).
 - **[StudyBuddy SMP](https://github.com/trihatmojo/studybuddy-smp)** — Offline-ready interactive web study companion for Grade 9 students built for Algonova Holiday Challenge 2026 — featuring a Pomodoro focus timer with XP/leveling, 12-question quick quiz with instant explanations, pinnable formula notes, and progress analytics via localStorage (live on GitHub Pages at trihatmojo.github.io/studybuddy-smp).
@@ -15,8 +15,9 @@ Builder focused on **AI Agentic Workflows**, **LLM Integrations**, and **Practic
 - **`brat-sticker-js`** — Zero-FFmpeg Node.js library for anti-clip Brat stickers and word-by-word animated WebP stickers using Sharp (`node:test` + GitHub Actions CI).
 - **`ats-score-js`** — Zero-dependency Node.js library for 4-dimension ATS resume scoring and job description keyword gap analysis (`node:test` + GitHub Actions CI).
 
-## Merged Open-Source Contributions (11 PRs)
+## Merged Open-Source Contributions (12 PRs)
 
+- **radekwojpl2/session-observer (PR #233 — Merged)** — Added configurable Settings view visibility toggles (`feat(views): show or hide views from Settings`) for a live AI coding-agent dashboard.
 - **anoopcodehack/DevBoard (PR #712–#715, #727, #731 — Merged)** — Shipped 6 UI/UX & analytics features: completion rate percentage on overview card, snippet line counter in TaskCard header, Copy link action in TaskCard context menu, empty-state hint on Activity Velocity heatmap, Caps Lock warning on Login password input, and auto-fill GitHub Issue # when pasting an Issue URL.
 - **8f4e/8f4e (PR #1729 — Merged)** — Refactored tokenizer and editor-state modules to share a single comment continuation line helper.
 - **8f4e/8f4e (PR #1725 — Merged)** — Refactored the TypeScript WebAssembly compiler preparser to reuse the shared `startsWithInstruction` directive matcher.
