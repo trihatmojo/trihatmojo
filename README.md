@@ -2,7 +2,7 @@
 
 Builder focused on **AI Agentic Workflows**, **LLM Integrations**, and **Practical Web Automation**. I enjoy building resilient, always-on tools and interactive web apps that solve real problems.
 
-🔗 **Connect with me:** [Portfolio](https://trihatmojo.github.io) · [LinkedIn](https://www.linkedin.com/in/bagas-trihat-910505407/)
+🔗 **Connect with me:** [Portfolio](https://trihatmojo.github.io) · [LinkedIn](https://www.linkedin.com/in/trihatmojo/)
 
 ## Featured Projects
 
@@ -15,12 +15,15 @@ Builder focused on **AI Agentic Workflows**, **LLM Integrations**, and **Practic
 - **`brat-sticker-js`** — Zero-FFmpeg Node.js library for anti-clip Brat stickers and word-by-word animated WebP stickers using Sharp (`node:test` + GitHub Actions CI).
 - **`ats-score-js`** — Zero-dependency Node.js library for 4-dimension ATS resume scoring and job description keyword gap analysis (`node:test` + GitHub Actions CI).
 
-## Merged Open-Source Contributions (12 PRs)
+## Merged Open-Source Contributions (23 PRs)
 
+- **anoopcodehack/DevBoard (PR #712–#715, #727, #731, #791 — 7 Merged)** — Shipped 7 UI/UX & analytics features: completion rate percentage on overview card, snippet line counter in TaskCard header, Copy link action in TaskCard context menu, empty-state hint on Activity Velocity heatmap, Caps Lock warning on Login password input, auto-fill GitHub Issue # from pasted URL, and persisted Activity Velocity collapsed state in localStorage.
+- **rikkurea-boop/DataForge (PR #23–#26 — 4 Merged)** — Added multilingual SFT dataset examples and validation improvements.
+- **8f4e/8f4e (PR #1725, #1729 — 2 Merged)** — Refactored TypeScript WebAssembly compiler preparser (`startsWithInstruction`) and shared tokenizer/editor-state comment continuation helper.
 - **radekwojpl2/session-observer (PR #233 — Merged)** — Added configurable Settings view visibility toggles (`feat(views): show or hide views from Settings`) for a live AI coding-agent dashboard.
-- **anoopcodehack/DevBoard (PR #712–#715, #727, #731 — Merged)** — Shipped 6 UI/UX & analytics features: completion rate percentage on overview card, snippet line counter in TaskCard header, Copy link action in TaskCard context menu, empty-state hint on Activity Velocity heatmap, Caps Lock warning on Login password input, and auto-fill GitHub Issue # when pasting an Issue URL.
-- **8f4e/8f4e (PR #1729 — Merged)** — Refactored tokenizer and editor-state modules to share a single comment continuation line helper.
-- **8f4e/8f4e (PR #1725 — Merged)** — Refactored the TypeScript WebAssembly compiler preparser to reuse the shared `startsWithInstruction` directive matcher.
+- **lingdojo/kana-dojo (PR #35417 — Merged)** — Contributed open-source feature/fix to Japanese kana learning web app.
+- **ProstoAndriuha/codesnap (PR #173 — Merged)** — Contributed code snapshot improvement.
+- **mertkayacs/postkitty (PR #28 — Merged)**, **mertkayacs/jevoss (PR #19 — Merged)**, **mertkayacs/tholos (PR #41 — Merged)**, **nudarofficial/humanize (PR #8 — Merged)** — Shipped 4 open-source contributions across developer & web tools.
 - **aiacta-org/aiacta (PR #221 — Merged)** — Fixed minute-precision UTC ISO 8601 timestamp formatting across Node.js SDK, test harness, and Go SDK.
 - **sTUNTOW/openhalal (PR #13 — Merged)** — Added 14 canonical halal certifier tags verified against the Open Food Facts taxonomy (~220k+ real products).
 - **hannahro15/Musical-Match-Saga (PR #467 — Merged)** — Fixed Jest mock cleanup (`mockReset`) in the home-screen flow test suite to prevent cross-test leaks.
@@ -29,6 +32,7 @@ Builder focused on **AI Agentic Workflows**, **LLM Integrations**, and **Practic
 
 - **[Legacy Responsive Web Design V8 — freeCodeCamp](https://freecodecamp.org/certification/fcc-2acdcf35-fdc1-4055-950f-cd6ee15eea6f/responsive-web-design)** — Developer Certification (~300 hours of work, issued December 13, 2026).
 - **[Legacy JavaScript Algorithms and Data Structures V7 — freeCodeCamp](https://www.freecodecamp.org/certification/fcc-2acdcf35-fdc1-4055-950f-cd6ee15eea6f/javascript-algorithms-and-data-structures)** — Developer Certification (~300 hours of work, issued December 12, 2026).
+- **Apa itu AI Generatif? — LinkedIn Learning** — Course Certificate by Pinar Demirdag (issued December 17, 2026).
 
 ## Tech Stack
 
