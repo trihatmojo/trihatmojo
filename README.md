@@ -15,8 +15,13 @@ Builder focused on **AI Agentic Workflows**, **LLM Integrations**, and **Practic
 - **`brat-sticker-js`** — Zero-FFmpeg Node.js library for anti-clip Brat stickers and word-by-word animated WebP stickers using Sharp (`node:test` + GitHub Actions CI).
 - **`ats-score-js`** — Zero-dependency Node.js library for 4-dimension ATS resume scoring and job description keyword gap analysis (`node:test` + GitHub Actions CI).
 
-## Merged Open-Source Contributions (27 PRs)
+## Merged Open-Source Contributions (34 PRs)
 
+- **iamjpsonkar/JaySoft-Dev-Studio (PR #57, #58 — 2 Merged)** — Built client-side Password Generator (CSPRNG rejection sampling) and Text Stats & Whitespace tools with full continuity docs and unit tests.
+- **gacherubini/revy-agents (PR #179, #180 — 2 Merged)** — Added accessibility `aria-label` to New chat button and fixed singular/plural cron schedule phrasing across EN/PT locales.
+- **mertkayacs/ultramod (PR #53 — Merged)** — Added Windows project path support in `relativeTo` helper.
+- **lazyboy1234/downloader-cli (PR #5 — Merged)** — Added `--ndjson` streaming JSON output option for `search` and `list` commands with end-to-end tests.
+- **CoderPiyush07/ableton-cook-timer (PR #14 — Merged)** — Added real-world VST plugin spacing regression test cases.
 - **anoopcodehack/DevBoard (PR #712–#715, #727, #731, #791 — 7 Merged)** — Shipped 7 UI/UX & analytics features: completion rate percentage on overview card, snippet line counter in TaskCard header, Copy link action in TaskCard context menu, empty-state hint on Activity Velocity heatmap, Caps Lock warning on Login password input, auto-fill GitHub Issue # from pasted URL, and persisted Activity Velocity collapsed state in localStorage.
 - **rikkurea-boop/DataForge (PR #23–#26 — 4 Merged)** — Added multilingual SFT dataset examples and validation improvements.
 - **8f4e/8f4e (PR #1725, #1729 — 2 Merged)** — Refactored TypeScript WebAssembly compiler preparser (`startsWithInstruction`) and shared tokenizer/editor-state comment continuation helper.
